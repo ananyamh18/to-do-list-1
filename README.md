@@ -101,4 +101,6 @@ The project demonstrates:
 
 The Daily To-Do List project demonstrates how HTML, CSS, and JavaScript can be combined to develop a useful task management application.
 
-It also provides practical experience with Git, GitHub, version control, and website deployment.
+## Pull Request Practice
+
+This section was added on a feature branch to practise GitHub pull requests.
